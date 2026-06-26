@@ -1,0 +1,46 @@
+
+//new connection
+
+
+1.  open run sql command line;
+
+2.  sql> connect system/system@xe
+     connected;
+
+3.  sql> select * from all_user;
+     
+     username                             user_di created
+==================================================================
+     bsc21                                 date
+
+4   sql>drop user bsc21 cascade;
+     user dropped
+
+5.  sql> ALTER TABLESPACE SYSTEM ADD DATAFILE 'C:\ORACLEXE\ORADATA\XE\SYSTEM2.dbf' SIZE 1024M AUTOEXTEND ON NEXT 100M MAXSIZE UNLIMITED;
+         
+         TABLESPACE ALTERED
+
+6   sql>create user bsc identified by bsc;
+
+7   sql>grant dba to bsc;
+
+8   sql>$imp
+
+9      Import: Relases 
+
+       username:
+       password:
+      
+      connected to: oracle database 10g express edition reless10.2.0.1.0
+
+      import file:  export.dmp>d:\damp name.dmp
+
+      enter insert buffer size (minimum is 812)     enter
+      enter
+      enter
+      
+      import entire export file (yes/no):no>y
+
+
+
+
